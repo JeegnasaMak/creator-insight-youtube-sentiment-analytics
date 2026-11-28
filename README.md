@@ -178,17 +178,6 @@ Open `frontend/index.html` using Visual Studio Code Live Server or another local
 
 ---
 
-## Data Privacy and Security
-
-- API keys and database credentials must not be committed to GitHub.
-- Store sensitive configuration values in environment variables.
-- Do not upload `.env` files or private credentials.
-- Review datasets before publishing them.
-- Avoid exposing commenter usernames or other personal information.
-- Ensure that images and other third-party assets are shared only when permitted.
-
----
-
 ## Project Objective
 
 The objective of Creator Insight is to demonstrate the practical integration of data acquisition, data preprocessing, Natural Language Processing, sentiment analysis, relational database management, backend development, and data visualization to generate meaningful insights from YouTube audience interactions.
