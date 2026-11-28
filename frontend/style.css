@@ -1,0 +1,550 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8fafc;
+    color: #172033;
+}
+
+
+/* ==============================
+   HEADER
+================================ */
+
+.hero {
+    background: white;
+    border-bottom: 1px solid #e5eaf1;
+    padding: 35px 0;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    margin: 8px 0;
+    font-size: 32px;
+    color: #111827;
+}
+
+.hero p {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.hero-badge {
+    border: 1px solid #dbeafe;
+    background: #eff6ff;
+    color: #2563eb;
+
+    padding: 10px 16px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+
+/* ==============================
+   MAIN
+================================ */
+
+main {
+    width: 90%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+
+/* ==============================
+   STAT CARDS
+================================ */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    background: white;
+
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.10);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+
+    background: #eff6ff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    font-size: 21px;
+}
+
+.stat-label {
+    font-size: 11px;
+    color: #64748b;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.stat-card p {
+    margin: 5px 0 0;
+    font-size: 25px;
+    font-weight: bold;
+    color: #111827;
+}
+
+
+/* ==============================
+   SECTION HEADINGS
+================================ */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    margin-bottom: 22px;
+}
+
+.section-tag {
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+    margin: 5px 0 0;
+    font-size: 24px;
+    color: #111827;
+}
+
+.section-heading > p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   CREATOR CARDS
+================================ */
+
+.creator-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.creator-card {
+    background: white;
+
+    border: 1px solid #e5eaf1;
+    border-radius: 16px;
+
+    padding: 24px 18px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+
+    transition: 0.25s;
+}
+
+.creator-card:hover {
+    transform: translateY(-6px);
+    border-color: #bfdbfe;
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.12);
+}
+
+.creator-card img {
+    width: 105px;
+    height: 105px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 4px solid #eff6ff;
+
+    margin-bottom: 8px;
+}
+
+.creator-card h3 {
+    margin: 10px 0 18px;
+
+    font-size: 17px;
+    color: #111827;
+}
+
+.creator-stat {
+    display: flex;
+    justify-content: space-between;
+
+    border-top: 1px solid #eef2f7;
+
+    padding: 10px 0;
+
+    font-size: 12px;
+}
+
+.creator-stat span {
+    color: #64748b;
+}
+
+.creator-stat strong {
+    color: #1e293b;
+}
+
+
+/* ==============================
+   CHARTS
+================================ */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.chart-card {
+    background: white;
+
+    border: 1px solid #e5eaf1;
+    border-radius: 16px;
+
+    padding: 22px;
+
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.chart-header {
+    border-bottom: 1px solid #eef2f7;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.chart-header h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #111827;
+}
+
+.chart-header p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.chart-box {
+    height: 330px;
+    position: relative;
+}
+
+
+/* ==============================
+   VIDEOS
+================================ */
+
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.video-card {
+    background: white;
+
+    border: 1px solid #e5eaf1;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+
+    transition: 0.25s;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.10);
+}
+
+.video-card img {
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.video-card-content {
+    padding: 20px;
+}
+
+.video-card-content h3 {
+    margin: 0 0 14px;
+
+    font-size: 16px;
+    line-height: 1.4;
+
+    color: #111827;
+}
+
+.video-creator {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.video-stats {
+    display: flex;
+    gap: 15px;
+
+    border-top: 1px solid #eef2f7;
+
+    padding-top: 13px;
+
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   COMMENTS
+================================ */
+
+.comments-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.comment-card {
+    background: white;
+
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+
+    padding: 18px;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+
+    transition: 0.2s;
+}
+
+.comment-card:hover {
+    border-color: #bfdbfe;
+}
+
+.comment-author {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.comment-text {
+    color: #334155;
+    line-height: 1.6;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.comment-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-top: 1px solid #eef2f7;
+
+    padding-top: 10px;
+
+    font-size: 11px;
+    color: #64748b;
+}
+
+.sentiment-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.sentiment-positive {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.sentiment-neutral {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.sentiment-negative {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+
+/* ==============================
+   FOOTER
+================================ */
+
+footer {
+    background: white;
+
+    border-top: 1px solid #e5eaf1;
+
+    padding: 25px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #64748b;
+}
+
+footer strong {
+    display: block;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+footer span {
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1100px) {
+
+    .stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .creator-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-container,
+    .comments-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    main {
+        width: 94%;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .creator-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading > p {
+        margin-top: 8px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    footer {
+        display: block;
+    }
+
+    footer p {
+        margin-top: 12px;
+    }
+
+}

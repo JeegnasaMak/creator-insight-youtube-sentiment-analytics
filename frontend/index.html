@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YouTube Creator & Sentiment Analytics Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <div>
+                <span class="eyebrow">DATA ANALYTICS PLATFORM</span>
+
+                <h1>YouTube Creator & Sentiment Analytics Platform</h1>
+
+                <p>
+                    Creator Performance • Video Analytics • Audience Sentiment
+                </p>
+            </div>
+
+            <div class="hero-badge">
+                <span class="status-dot"></span>
+                LIVE ANALYTICS
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- SUMMARY -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div>
+                    <span class="stat-label">CREATORS</span>
+                    <p id="totalCreators">0</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🎬</div>
+                <div>
+                    <span class="stat-label">VIDEOS</span>
+                    <p id="totalVideos">0</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">💬</div>
+                <div>
+                    <span class="stat-label">COMMENTS</span>
+                    <p id="totalComments">0</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">👁</div>
+                <div>
+                    <span class="stat-label">TOTAL VIEWS</span>
+                    <p id="totalViews">0</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">❤️</div>
+                <div>
+                    <span class="stat-label">TOTAL LIKES</span>
+                    <p id="totalLikes">0</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CREATOR PERFORMANCE -->
+        <section>
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">CREATOR ANALYTICS</span>
+                    <h2>Creator Performance</h2>
+                </div>
+
+                <p>Compare the performance of all creators</p>
+            </div>
+
+            <div id="creatorContainer" class="creator-container"></div>
+
+        </section>
+
+
+        <!-- CHARTS -->
+        <section>
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">AUDIENCE INSIGHTS</span>
+                    <h2>Sentiment Analytics</h2>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+                        <div>
+                            <h3>Overall Audience Sentiment</h3>
+                            <p>Distribution of audience reactions</p>
+                        </div>
+                    </div>
+
+                    <div class="chart-box">
+                        <canvas id="sentimentChart"></canvas>
+                    </div>
+
+                </div>
+
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+                        <div>
+                            <h3>Creator-wise Sentiment</h3>
+                            <p>Sentiment comparison across creators</p>
+                        </div>
+                    </div>
+
+                    <div class="chart-box">
+                        <canvas id="creatorSentimentChart"></canvas>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOP VIDEOS -->
+        <section>
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-tag">VIDEO ANALYTICS</span>
+                    <h2>Top Performing Videos</h2>
+                </div>
+
+                <p>Highest performing videos based on views</p>
+
+            </div>
+
+            <div id="videoContainer" class="video-container"></div>
+
+        </section>
+
+
+        <!-- COMMENTS -->
+        <section>
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-tag">AUDIENCE FEEDBACK</span>
+                    <h2>Recent Comments</h2>
+                </div>
+
+                <p>Latest audience reactions and sentiment</p>
+
+            </div>
+
+            <div id="commentContainer" class="comments-container"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div>
+            <strong>YouTube Creator & Sentiment Analytics Platform</strong>
+            <span>Data Engineering Project</span>
+        </div>
+
+        <p>Built By Jeegnasa Dhiraj Makwanaa-68</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
