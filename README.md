@@ -1,51 +1,70 @@
 # CREATOR INSIGHT
-## A YouTube Creator and Sentiment Analytics Platform
+### A YouTube Creator and Sentiment Analytics Platform
 
-**Creator Insight** is a YouTube analytics platform designed to analyze creator performance and understand audience reactions through sentiment analysis of YouTube comments.
+**Creator Insight** is a data analytics platform developed to study YouTube creator performance and understand audience reactions through sentiment analysis.
 
-The platform collects creator, video, and comment data using the **YouTube Data API v3**, processes the collected information using **Python and Pandas**, and performs sentiment analysis using **NLTK VADER**. The processed data is stored in a MySQL database and accessed through a Flask backend, while the frontend provides an interface to explore creator and audience insights.
+The project collects channel, video and comment data using the **YouTube Data API v3**, processes it using **Python and Pandas**, and analyzes audience comments using **NLTK VADER**. The processed data is stored in **MySQL** and presented through a web-based dashboard and interactive Tableau visualizations.
 
 ---
 
 ## Project Overview
 
-Understanding audience reactions is important for evaluating the performance and reach of digital content creators.
+Understanding audience engagement and reactions is important when evaluating digital content creators.
 
-Creator Insight provides an analytical approach to this problem by collecting YouTube data, processing audience comments, classifying their sentiment, and presenting meaningful insights through a web-based platform.
+Creator Insight brings creator statistics, video performance and audience sentiment together in one platform. It transforms raw YouTube data into structured information and meaningful visual insights.
 
-The project integrates data acquisition, data preprocessing, Natural Language Processing (NLP), database management, backend development, and data visualization.
+### Project Highlights
+
+| Metric | Project Data |
+|---|---:|
+| YouTube Creators | 5 |
+| Videos Collected | 100 |
+| Comments Analyzed | 2,000 |
+| Positive Comments | 527 |
+| Neutral Comments | 1,341 |
+| Negative Comments | 132 |
+
+---
 
 ## Key Features
 
-- **YouTube Data Collection:** Collect creator, channel, video, and comment information using YouTube Data API v3.
-- **Data Preprocessing:** Clean, organize, and transform collected data using Python and Pandas.
-- **Sentiment Analysis:** Analyze audience comments using NLTK VADER.
-- **Sentiment Classification:** Categorize comments into Positive, Neutral, and Negative sentiments.
-- **Database Management:** Store and manage creator, video, and comment information using MySQL.
-- **Backend Integration:** Use Flask to handle backend operations and database connectivity.
-- **Interactive Frontend:** Explore creator information and audience insights through a web interface.
-- **Visual Analytics:** Understand sentiment patterns and creator performance through analytical visualizations.
+- **YouTube Data Collection:** Collects creator, channel, video and comment information using YouTube Data API v3.
+- **Data Preprocessing:** Cleans and organizes collected datasets using Python and Pandas.
+- **Sentiment Analysis:** Uses NLTK VADER to analyze audience comments.
+- **Sentiment Classification:** Categorizes comments into Positive, Neutral and Negative.
+- **MySQL Database:** Stores creator, video and comment information in relational tables.
+- **Flask Backend:** Provides APIs to retrieve and serve database information.
+- **Web Dashboard:** Displays creator statistics, video performance and audience insights.
+- **Tableau Visualization:** Provides additional analytical dashboards for exploring creator performance and audience sentiment.
 
 ---
 
 ## Technology Stack
 
-| Component | Technologies |
+| Component | Technology |
 |---|---|
 | Data Collection | YouTube Data API v3 |
 | Programming Language | Python |
 | Data Processing | Pandas |
-| Sentiment Analysis | NLTK VADER |
-| Backend | Flask |
+| Natural Language Processing | NLTK |
+| Sentiment Analysis | VADER |
 | Database | MySQL |
+| Backend | Flask |
 | Frontend | HTML, CSS, JavaScript |
-| Data Visualization | Tableau, where applicable |
+| Browser Charts | Chart.js |
+| Data Visualization | Tableau |
 
 ---
 
-## System Architecture and Database Design
+## System Architecture
 
-The following diagram illustrates the proposed system architecture and database design of Creator Insight.
+The project follows a data pipeline that connects data collection, processing, storage and visualization.
+
+**YouTube Data API → Python ETL Pipeline → MySQL Database → Flask Backend → Web Dashboard**
+
+Tableau is also used to create additional analytical visualizations.
+
+### Architecture and Database Design
 
 ![Proposed System Architecture and Database Design](./Proposed%20System%20Architecture%20and%20Database%20Design.png)
 
@@ -53,27 +72,52 @@ The following diagram illustrates the proposed system architecture and database 
 
 ## Project Workflow
 
-### 1. Data Collection
-The YouTube Data API v3 is used to retrieve creator/channel information, video details, and audience comments.
+**1. Data Collection**
 
-### 2. Data Preprocessing
-Python and Pandas are used to clean, organize, and prepare the collected datasets for further analysis.
+YouTube Data API v3 is used to collect channel information, video statistics and audience comments from five selected creators.
 
-### 3. Sentiment Analysis
-NLTK VADER analyzes the textual comments and calculates sentiment scores. Based on these scores, comments are classified into:
+**2. Data Preprocessing**
+
+Python and Pandas are used to clean, organize and prepare the collected data for analysis.
+
+**3. Sentiment Analysis**
+
+NLTK VADER analyzes the text of YouTube comments and generates sentiment scores. Comments are classified into three categories:
 
 - Positive
 - Neutral
 - Negative
 
-### 4. Database Storage
-The processed information is loaded into a MySQL database for structured storage and retrieval.
+**4. Database Storage**
 
-### 5. Backend Processing
-The Flask backend connects the application with the database and handles the required application operations.
+The processed information is stored in MySQL using three main tables:
 
-### 6. Frontend and Visualization
-The frontend provides an interface to explore creator and audience information, while visual analytics help interpret sentiment patterns.
+- `creators` – stores creator and channel information.
+- `videos` – stores video details and performance statistics.
+- `comments` – stores comment text, likes and sentiment results.
+
+**5. Backend Development**
+
+Flask connects the frontend with the MySQL database through API endpoints.
+
+**6. Dashboard and Visualization**
+
+The frontend displays creator performance, video analytics and audience sentiment. Tableau provides additional interactive visualizations.
+
+---
+
+## Sentiment Analysis Results
+
+The sentiment analysis was performed on 2,000 YouTube comments.
+
+| Sentiment | Number of Comments |
+|---|---:|
+| Positive | 527 |
+| Neutral | 1,341 |
+| Negative | 132 |
+| **Total** | **2,000** |
+
+These results provide an overview of audience reactions across the selected creators and their videos.
 
 ---
 
@@ -123,73 +167,119 @@ YouTube_Creator_Sentiment_Analytics/
 
 ---
 
-## Running the Project
+## Running the Project Locally
 
 ### Prerequisites
 
-- Python installed on your system
+- Python
 - MySQL Server
 - YouTube Data API v3 API key
-- Required Python libraries used by the project
-- Visual Studio Code or another code editor
+- Required Python libraries
+- A code editor such as Visual Studio Code
 
-### Setup Instructions
-
-**1. Clone the repository**
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/JeegnasaMak/creator-insight-youtube-sentiment-analytics.git
 ```
 
-**2. Navigate to the project directory**
+### 2. Navigate to the Project
 
 ```bash
 cd creator-insight-youtube-sentiment-analytics
 ```
 
-**3. Create and activate a virtual environment**
+### 3. Set Up the Database
 
-Windows PowerShell:
+Create a MySQL database named:
 
-```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
+```sql
+CREATE DATABASE youtube_analytics;
 ```
 
-**4. Install dependencies**
+Create the required tables: `creators`, `videos` and `comments`, using the database schema provided with the project.
 
-Install the Python packages required by the project. Refer to the imports in the source files or the project's dependency file, if included.
+### 4. Configure Credentials
 
-**5. Configure credentials**
+Configure the YouTube API key and MySQL connection details according to the project configuration.
 
-Configure the YouTube Data API key and MySQL connection settings using environment variables. Do not place actual API keys or database passwords in the source code.
+Do not upload API keys, passwords or other private credentials to GitHub.
 
-**6. Run the data collection and processing scripts**
+### 5. Start the Flask Backend
 
-The scripts in the `src/` directory handle data collection, preprocessing, sentiment analysis, image downloading, and database loading.
+Open a terminal:
 
-**7. Start the Flask backend**
+```powershell
+cd backend
+python app.py
+```
 
-Run the Flask application from the `backend/` directory using the configuration required by the application.
+The Flask application runs locally at:
 
-**8. Launch the frontend**
+```text
+http://127.0.0.1:5000
+```
 
-Open `frontend/index.html` using Visual Studio Code Live Server or another local web server.
+### 6. Start the Frontend
+
+Open a second terminal:
+
+```powershell
+cd frontend
+python -m http.server 5500
+```
+
+Open the dashboard in your browser:
+
+```text
+http://localhost:5500
+```
+
+Keep both terminals running while using the application.
+
+---
+
+## Tableau Dashboard
+
+The project also includes an interactive Tableau dashboard for analyzing creator performance, video statistics and audience sentiment.
+
+**View the Tableau Dashboard:**
+
+[YouTube Creator & Sentiment Analytics – Tableau Public](https://public.tableau.com/views/YouTubeCreatorSentimentAnalyticsDashboard_68/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
 ## Project Objective
 
-The objective of Creator Insight is to demonstrate the practical integration of data acquisition, data preprocessing, Natural Language Processing, sentiment analysis, relational database management, backend development, and data visualization to generate meaningful insights from YouTube audience interactions.
+The objective of Creator Insight is to demonstrate how data engineering and analytics technologies can be integrated to collect, process, store and analyze real-world YouTube data.
+
+The project combines API-based data acquisition, data preprocessing, Natural Language Processing, relational database management, backend development and data visualization in one application.
 
 ---
 
 ## Project Status
 
-Academic project developed to explore YouTube creator analytics and audience sentiment analysis.
+**Completed – Academic Data Engineering Mini Project**
 
-This repository contains the project source code, data-processing workflow, application components, and system architecture documentation.
+The project includes a complete data collection and processing workflow, sentiment analysis, MySQL database integration, Flask backend, web-based analytics dashboard and Tableau visualizations.
+
+The current implementation analyzes data collected from five YouTube creators, covering 100 videos and 2,000 audience comments.
 
 ---
 
-By- Jeegnasa Makwana
+## Future Scope
+
+- Add more YouTube creators and videos.
+- Schedule automated data collection and database updates.
+- Analyze audience sentiment over different time periods.
+- Introduce additional engagement and performance metrics.
+- Explore advanced sentiment analysis and predictive analytics.
+
+---
+
+## Author
+
+**Jeegnasa Makwana**
+
+Data Engineering Mini Project  
+Department of Computer Engineering
