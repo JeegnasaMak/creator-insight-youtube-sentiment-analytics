@@ -280,5 +280,4 @@ The current implementation analyzes data collected from five YouTube creators, c
 ## Author
 
 **Jeegnasa Makwana**
-
 Data Engineering Mini Project  
