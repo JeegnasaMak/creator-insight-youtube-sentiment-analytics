@@ -47,7 +47,7 @@ The project integrates data acquisition, data preprocessing, Natural Language Pr
 
 The following diagram illustrates the proposed system architecture and database design of Creator Insight.
 
-[Proposed System Architecture and Database Design.png](https://github.com/JeegnasaMak/creator-insight-youtube-sentiment-analytics/blob/main/Proposed%20System%20Architecture%20and%20Database%20Design.png "Proposed System Architecture and Database Design.png")
+![Proposed System Architecture and Database Design](./Proposed%20System%20Architecture%20and%20Database%20Design.png)
 
 ---
 
@@ -203,6 +203,4 @@ This repository contains the project source code, data-processing workflow, appl
 
 ---
 
-## Contributors
-
-Add the names of the project contributors here.
+By- Jeegnasa Makwana
